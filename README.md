@@ -1,5 +1,3 @@
-[![Potluckers shared table](./.github/readme/banner.webp)](./.github/readme/banner-full.webp)
-
 &nbsp;
 
 <div align="center">
