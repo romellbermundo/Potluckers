@@ -24,7 +24,6 @@ function PlayingNavBar() {
     })
       .then((res) => res.json())
       .then((data) => {
-        console.log(data, "userData");
         setUser(data.data);
         console.log(user.fname);
       })
